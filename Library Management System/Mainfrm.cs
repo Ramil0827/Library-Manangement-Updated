@@ -24,7 +24,7 @@ namespace Library_Management_System
 
         private void exitToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            this.Close();
+           Application.Exit();
         }
     }
 }
